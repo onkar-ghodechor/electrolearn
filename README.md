@@ -1,12 +1,11 @@
+
 # ⚡ ElectroLearn – Electronics Learning Hub
 
-\<p align="center">
-&#x20; \<strong>Explore Electronics. Understand Concepts. Test Your Knowledge.\</strong>
-\</p>
+**Explore Electronics. Understand Concepts. Test Your Knowledge.**
 
-\<p align="center">   An interactive learning platform designed to make electronics concepts easier to understand through simple explanations and quizzes. \</p>
+An interactive learning platform designed to make electronics concepts easier to understand through simple explanations and quizzes.
 
-\<p align="center">   \<a href="[https://electrolearn-rouge.vercel.app/](https://electrolearn-rouge.vercel.app/)">     🌐 Visit Live Website   \</a> \</p>
+🌐 **[Visit Live Website](https://electrolearn-rouge.vercel.app/)**
 
 ---
 
@@ -23,26 +22,22 @@ This project was developed as a practical step towards combining electronics kno
 - 📚 **Electronics Learning:** Explore fundamental electronics topics.
 - 🔍 **Smart Search:** Find learning topics easily.
 - 🧩 **Interactive Quizzes:** Test your electronics knowledge.
-- 📊 **Quiz Results:** View your score and learning progress.
+- 📊 **Quiz Results:** View your quiz score.
 - 📱 **Responsive Design:** Access the platform on different screen sizes.
 - 🎨 **Modern UI:** Clean, futuristic dark-themed interface.
 
 ## 📖 Topics Covered
 
-| Topic            | Description                            |
-| ---------------- | -------------------------------------- |
-| Resistors        | Resistance and its applications        |
-| Capacitors       | Capacitance and energy storage         |
-| Diodes           | Current flow and rectification         |
-| Transistors      | Electronic switching and amplification |
-| Logic Gates      | Fundamentals of digital electronics    |
-| Microcontrollers | Introduction to embedded systems       |
+| Topic | Description |
+|---|---|
+| Resistors | Resistance and its applications |
+| Capacitors | Capacitance and energy storage |
+| Diodes | Current flow and rectification |
+| Transistors | Electronic switching and amplification |
+| Logic Gates | Fundamentals of digital electronics |
+| Microcontrollers | Introduction to embedded systems |
 
 ## 🛠️ Technologies Used
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,vscode,git,github,vercel](https://skillicons.dev/icons?i=html,css,js,vscode,git,github,vercel)" alt="Technology stack"/>
-\</p>
 
 - **HTML5** – Website structure
 - **CSS3** – Styling and responsive layout
@@ -54,11 +49,9 @@ This project was developed as a practical step towards combining electronics kno
 
 ```text
 ElectroLearn/
-│
 ├── index.html
 ├── style.css
 ├── script.js
-│
 └── pages/
     ├── topic.html
     └── quiz.html
@@ -88,7 +81,7 @@ Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
 Experience ElectroLearn here:
 
-[**https://electrolearn-rouge.vercel.app/**](https://electrolearn-rouge.vercel.app/)
+**[https://electrolearn-rouge.vercel.app/](https://electrolearn-rouge.vercel.app/)**
 
 ## 🎯 Project Goals
 
@@ -118,6 +111,6 @@ Interested in electronics, programming, embedded systems, and building practical
 
 ---
 
-\<p align="center">   \<strong>⚡ Learn Electronics. Build Knowledge. Create Technology.\</strong> \</p>
+**⚡ Learn Electronics. Build Knowledge. Create Technology.**
 
-\<p align="center">   Made with ❤️ and curiosity. \</p>
+Made with ❤️ and curiosity.
