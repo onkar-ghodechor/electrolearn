@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Quiz | ElectroLearn</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="../index.html" class="logo">⚡ ElectroLearn</a>
+
+        <div class="nav-links active">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#learn">Learn</a>
+            <a href="quiz.html">Quiz</a>
+        </div>
+    </nav>
+
+    <main class="quiz-container">
+
+        <p class="section-tag" style="text-align:center">
+            TEST YOUR KNOWLEDGE
+        </p>
+
+        <h1>Electronics Quiz ⚡</h1>
+
+        <p class="quiz-subtitle">
+            Answer 10 questions and check your electronics knowledge.
+        </p>
+
+        <section class="quiz-card" id="quizCard">
+
+            <p class="quiz-progress" id="quizProgress">
+                Question 1 of 10
+            </p>
+
+            <h2 class="question" id="questionText">
+                Loading question...
+            </h2>
+
+            <div class="options" id="optionsContainer"></div>
+
+            <p class="feedback" id="feedback" aria-live="polite"></p>
+
+            <div class="quiz-actions">
+                <a href="../index.html" class="explore-btn">
+                    Exit Quiz
+                </a>
+
+                <button class="btn" id="nextBtn" disabled>
+                    Next Question →
+                </button>
+            </div>
+
+        </section>
+
+        <!-- RESULTS -->
+
+        <section class="quiz-card" id="quizResult" hidden>
+
+            <h2 style="text-align:center;color:#00bfff">
+                Quiz Completed! 🎉
+            </h2>
+
+            <p style="text-align:center;color:#aab8cc">
+                Your final score is:
+            </p>
+
+            <div class="score" id="scoreText">0 / 10</div>
+
+            <p id="resultMessage"
+               style="text-align:center;color:#aab8cc">
+            </p>
+
+            <div style="text-align:center;margin-top:25px">
+                <button class="btn" id="restartBtn">
+                    Restart Quiz ↻
+                </button>
+
+                <br><br>
+
+                <a href="../index.html" class="explore-btn">
+                    Back to Home
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>⚡ ElectroLearn</h3>
+        <p>Learn Electronics. Understand Technology. Build the Future.</p>
+        <p class="copyright">© 2026 ElectroLearn</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
